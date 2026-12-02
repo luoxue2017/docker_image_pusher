@@ -1,5 +1,6 @@
 ##registry.cn-hangzhou.aliyuncs.com/share20
 ollama/ollama:rocm
+ollama/ollama:0.40.20-rc0-rocm
 #langgenius/dify-api:1.19.0
 #langgenius/dify-web:1.19.0
 #langgenius/dify-agent-backend:1.19.0
